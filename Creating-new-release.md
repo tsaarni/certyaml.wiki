@@ -1,5 +1,3 @@
-# Creating new release
-
 New release artifacts are automatically built by pushing tag that conforms with `v*`:
 
 ```console
